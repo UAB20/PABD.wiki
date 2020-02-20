@@ -23,7 +23,16 @@ Instalează cu comenzile următoare, în terminal:
 
 detalii: https://getcomposer.org/download/
 
+# Etape
+## Prima rulare: (indicații pentru Linux) 
+Obiectiv: să avem o copie a proiectului pe un sistem local (PC din laborator sau laptop personal).
 
+1. Creați cont personal pe github, trimiteți userul pe e-mail la ccucu@uab.ro (veți fi adăugat la echipă și la repository-ul pabd)
+2. După ce aveți acces la repository, faceți din contul github un FORK (buton dreapta sus)
+3. Pe calculatorul local, asigurați-vă că aveți terminalul pregătit. Pe sistemul local, creați o clona a repositoryului principal: Rulați în terminal comanda git clone https://github.com/uab20/PABD
+4. Comanda va crea, în folderul în care rulează, un folder PABD, cu proiectul de pe GitHub. Intrați în acest folder (cd PABD) și rulați composer install pentru a instala libăriile Symfony.
+5. Verificați dacă nu ați avut erori. Dacă ați avut erori la 4, căutați cu atenție în textul erorilor ce pachete extra trebuie instalate, apoi repetați pasul 4 (până nu mai aveți erori).
+6. Din folderul PABD, rulați comanda `composer require server`, apoi `php bin/console server:run` Dacă totul funcționează, ar trebui să aveți un mesaj că serverul local rulează și să puteți accesa un link unde să vedeți proiectul.
 
 
 
